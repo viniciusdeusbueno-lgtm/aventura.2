@@ -1,0 +1,22 @@
+body {
+    background-color:#17641b;
+    color:whitesmoke;
+    font-family: "Bai Jamjuree", sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 700px;
+    margin: 0;
+}
+button{
+    background-color:#0b9a12 ;
+    color: rgb(6, 31, 4);
+    font-family: "Bai Jamjuree", sans-serif;
+}
+
+.passo{ 
+    display: none;
+}
+.passo.ativo{
+    display: block;
+}
